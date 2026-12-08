@@ -13,7 +13,13 @@ public class Calculator {
        System.out.println("Addition:"+(a+b));
        System.out.println("Subtraction:"+(a-b));
        System.out.println("Multiplication:"+(a*b));
+        if(b==0){
+             System.out.println("Division is not possible");
+        }
+        else{
+            
        System.out.println("Division:"+(a/b));
+        }
 
     }
 }
