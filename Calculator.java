@@ -20,6 +20,7 @@ public class Calculator {
             
        System.out.println("Division:"+(a/b));
         }
+         System.out.println("Modulus:"+(a%b));
 
     }
 }
